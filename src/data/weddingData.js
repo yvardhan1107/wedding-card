@@ -118,7 +118,7 @@ export const EVENTS = [
 export const FAMILY_GROUPS = [
   {
     title: 'Uttarakankshi (With Warm Regards)',
-    members: ['Dinesh – Mithlesh', 'Awadhbihari – Rekha', 'Banwari – Surekha'],
+    members: ['Dinesh – Mithlesh', 'Avadh bihari – Rekha', 'Banwari – Surekha'],
   },
   {
     title: 'Darshanabhilashi (Eagerly Awaiting You)',
@@ -163,8 +163,8 @@ export const FAMILY_GROUPS = [
   {
     title: 'Pratishthan (Family Establishments)',
     members: [
-      'M.D. Farm (Pratapnagar, Jaipur)',
-      'Sudhanshu Medicos (Gangapur City)',
+      'M.D. Pharma (Pratapnagar, Jaipur)',
+      'Sudhanshu Medicose (Gangapur City)',
       'Aayu Fashion Rental (Gangapur City)',
     ],
   },
@@ -182,7 +182,7 @@ export const KIDS_INVITE = {
     'Darshik',
     'Mihir',
     'Neer',
-    'Vedaaksh',
+    'Vedaksh',
     'Prince',
     'Gargi',
   ],
